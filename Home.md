@@ -2,6 +2,13 @@
 
 October 5<sup>th</sup>&ndash;10<sup>th</sup>, 2015 at [Janelia](http://janelia.org)
 
+## Schedule at this time
+
+<dl>
+<dt>Monday, October 5<sup>th</sup></dt>
+<dd>9.30AM&ndash;?, Introduction, Tool demo</dd>
+</dl>
+
 ## Resources
 
 Links to tools:
