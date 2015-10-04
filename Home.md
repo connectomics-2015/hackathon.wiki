@@ -22,6 +22,6 @@ Links to tools:
 * [Viking](https://connectomes.utah.edu/) at [GitHub](https://github.com/jamesra/Viking)
 * [TrakEM2](http://www.ini.uzh.ch/~acardona/trakem2.html) at [GitHub](https://github.com/trakem2/TrakEM2)
 * [DVID](https://github.com/janelia-flyem/dvid/wiki) at [GitHub](https://github.com/janelia-flyem/dvid)
-* [Neurodata (Open Connectome Project)](https://neurodata.io) at [GitHub](https://github.com/openconnectome)
+* [Neurodata (Open Connectome Project)](http://neurodata.io) at [GitHub](https://github.com/openconnectome)
 
 &hellip;
