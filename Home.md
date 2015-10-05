@@ -24,4 +24,7 @@ Links to tools:
 * [DVID](https://github.com/janelia-flyem/dvid/wiki) at [GitHub](https://github.com/janelia-flyem/dvid)
 * [Neurodata (Open Connectome Project)](http://neurodata.io) at [GitHub](https://github.com/openconnectome)
 
+Links to data:
+* Bocklab [FAFBv7 cutouts](https://neuropil.janelia.org/public/150625_segmentation_samples/)
+
 &hellip;
